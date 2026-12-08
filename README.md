@@ -5,6 +5,7 @@
 - [JSON Schema](catalog.schema.json)
 - [Пример каталога](catalog.example.json)
 - [TypeScript-типы](catalog.types.ts)
+- [Контракт всех действий сайта](site-actions.v1.md)
 
 Для фронта импортируйте `TableCatalogV1` и `CatalogTable`. Для проверки полученного JSON используйте схему: она проверяет диапазоны координат и форматы строк во время выполнения.
 
