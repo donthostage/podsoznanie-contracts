@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "contacts": {
+    "phone": "+70000000000",
+    "telegramUrl": "https://t.me/ExampleVenue"
+  },
+  "tables": [
+    {
+      "id": "C1",
+      "label": "Столик C1",
+      "zone": "lounge",
+      "position": {
+        "x": 25.2,
+        "y": 78.8
+      },
+      "description": "Место в лаунж-зоне в нижней части схемы.",
+      "photo": "media/game.webp",
+      "photoCaption": "Фото игровой зоны лаунжа",
+      "features": [
+        "playstation"
+      ],
+      "capacity": null
+    },
+    {
+      "id": "C2",
+      "label": "Комната C2",
+      "zone": "lounge",
+      "position": {
+        "x": 5.6,
+        "y": 78
+      },
+      "description": "Приватное место для компании. Вместимость уточнит администратор.",
+      "photo": "media/white.webp",
+      "photoCaption": "Общий вид лаунж-зоны",
+      "features": [],
+      "capacity": null
+    },
+    {
+      "id": "C3",
+      "label": "Столик C3",
+      "zone": "lounge",
+      "position": {
+        "x": 3.7,
+        "y": 48.8
+      },
+      "description": "Столик вдоль левой стены лаунж-зоны.",
+      "photo": "media/white.webp",
+      "photoCaption": "Общий вид лаунж-зоны",
+      "features": [],
+      "capacity": null
+    },
+    {
+      "id": "C4",
+      "label": "Столик C4",
+      "zone": "lounge",
+      "position": {
+        "x": 8.1,
+        "y": 20.5
+      },
+      "description": "Столик в дальней части лаунж-зоны.",
+      "photo": "media/white.webp",
+      "photoCaption": "Общий вид лаунж-зоны",
+      "features": [],
+      "capacity": null
+    },
+    {
+      "id": "C5",
+      "label": "Столик C5",
+      "zone": "lounge",
+      "position": {
+        "x": 25.1,
+        "y": 20.5
+      },
+      "description": "Столик в дальней части лаунж-зоны, рядом с VIP.",
+      "photo": "media/game.webp",
+      "photoCaption": "Фото игровой зоны лаунжа",
+      "features": [
+        "playstation"
+      ],
+      "capacity": null
+    },
+    {
+      "id": "C6",
+      "label": "VIP · C6",
+      "zone": "vip",
+      "position": {
+        "x": 37.7,
+        "y": 23
+      },
+      "description": "Отдельная VIP-зона.",
+      "photo": "media/white.webp",
+      "photoCaption": "Фото лаунж-зоны",
+      "features": [
+        "playstation"
+      ],
+      "capacity": null
+    },
+    {
+      "id": "C7",
+      "label": "Столик C7",
+      "zone": "main",
+      "position": {
+        "x": 53,
+        "y": 19
+      },
+      "description": "Столик рядом с танцполом.",
+      "photo": "media/hall.webp",
+      "photoCaption": "Общий вид основного зала",
+      "features": [],
+      "capacity": null
+    },
+    {
+      "id": "C8",
+      "label": "Столик C8",
+      "zone": "main",
+      "position": {
+        "x": 53,
+        "y": 29
+      },
+      "description": "Столик рядом с танцполом.",
+      "photo": "media/hall.webp",
+      "photoCaption": "Общий вид основного зала",
+      "features": [],
+      "capacity": null
+    },
+    {
+      "id": "C9",
+      "label": "Столик C9",
+      "zone": "main",
+      "position": {
+        "x": 90.6,
+        "y": 21
+      },
+      "description": "Столик у правой стены основного зала.",
+      "photo": "media/hall.webp",
+      "photoCaption": "Общий вид основного зала",
+      "features": [],
+      "capacity": null
+    },
+    {
+      "id": "C10",
+      "label": "Столик C10",
+      "zone": "main",
+      "position": {
+        "x": 90.6,
+        "y": 42
+      },
+      "description": "Столик у правой стены рядом с танцполом.",
+      "photo": "media/hall.webp",
+      "photoCaption": "Общий вид основного зала",
+      "features": [],
+      "capacity": null
+    },
+    {
+      "id": "C11",
+      "label": "Столик C11",
+      "zone": "main",
+      "position": {
+        "x": 60.1,
+        "y": 79
+      },
+      "description": "Столик между входом и баром.",
+      "photo": "media/hall.webp",
+      "photoCaption": "Общий вид основного зала",
+      "features": [],
+      "capacity": null
+    }
+  ]
+}
